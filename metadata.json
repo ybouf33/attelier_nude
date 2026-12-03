@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Nude — Casablanca",
+  "description": "Nude creative house. Atelier floral contemporain, restaurant et réceptions sur mesure à Casablanca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
